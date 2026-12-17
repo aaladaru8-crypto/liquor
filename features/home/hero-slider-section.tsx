@@ -52,11 +52,11 @@ export function HeroSliderSection() {
   }, [isAutoPlaying])
 
   const handleCall = () => {
-    window.location.href = "tel:+917340050070"
+    window.location.href = "tel:+919509375097"
   }
 
   const handleWhatsApp = () => {
-    window.open("https://wa.me/917340050070?text=Hello, I'm interested in your premium liquor collection", "_blank")
+    window.open("https://wa.me/919509375097?text=Hello, I'm interested in your premium liquor collection", "_blank")
   }
 
   return (
