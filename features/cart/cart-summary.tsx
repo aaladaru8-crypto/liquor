@@ -158,7 +158,7 @@ function handleCheckout() {
   
   message += `\nPlease process my order.`
 
-  const phoneNumber = "917340050070"
+  const phoneNumber = "919509375097"
   const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`
   
   window.open(url, "_blank")
