@@ -6,7 +6,7 @@ export function JsonLd() {
     image: "https://daruaala.com/logo1.png", // Replace with actual domain
     "@id": "https://daruaala.com",
     url: "https://daruaala.com",
-    telephone: "7340050070",
+    telephone: "9509375097",
     email: "Aaladaru8@gmail.com",
     address: {
       "@type": "PostalAddress",
